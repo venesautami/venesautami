@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @venesautami
-- I'm a master student at ugent
-- I’m interested in marine biology research
-- I’m currently learning about potential impact of deep-sea mining on meiofauna communities
-- I like turtle and dark chocolate🍫
+- Master's student @UGent
+- I’m interested in global environmental and climate issue
+- I’m currently doing research related to potential impact of deep-sea mining on ecosystems
 
 <!---
 venesautami/venesautami is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
